@@ -45,7 +45,7 @@ and risk the oncoming lane for a bigger bonus.
   This project is not affiliated with the original authors.
 
 ## License
-Source code: MIT (see [LICENSE](LICENSE)). Graphics: © YOUR_NAME. Track data and assets adapted from *Atomic UGround* belong to their respective owners.
+Source code: MIT (see [LICENSE](LICENSE)). Graphics: © SKRTM. Track data and assets adapted from *Atomic UGround* belong to their respective owners.
 
 ---
 
@@ -61,7 +61,7 @@ Source code: MIT (see [LICENSE](LICENSE)). Graphics: © YOUR_NAME. Track data an
 
 **Важливо:** гра зібрана без USB-стека (`ARDUBOY_NO_USB`). Щоб залити на Arduboy будь-яку іншу гру, увімкніть його із затиснутою **▼** (або натисніть **▼** у меню) і одразу запускайте завантаження.
 
-**Автори:** код — Claude (ШІ від Anthropic), графіка — YOUR_NAME.
+**Автори:** код — Claude (ШІ від Anthropic), графіка — SKRTM.
 Неофіційний фанатський ремейк J2ME-гри *Atomic UGround* (2004, Plutonium Software); траси, таймінги й правила відтворено з оригіналу.
 
 Технічні подробиці й налаштування: [docs/DEVELOPMENT_UA.md](docs/DEVELOPMENT_UA.md).
